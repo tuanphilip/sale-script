@@ -153,5 +153,6 @@ Script đo tám cổng: độ dài, độ dài tiêu đề, mật độ con số
 |-----|----------|
 | `references/copy-playbook.md` | Chín khối chi tiết, quy tắc viết câu, checklist 20 mục, kế hoạch test, bản mẫu điền sẵn hoàn chỉnh |
 | `references/research-evidence.md` | Bằng chứng cho từng ngưỡng, 11 nguồn có mã trích dẫn, teardown 15 trang SaaS dẫn đầu |
+| `data/saas_lp_teardown.json` | Dữ liệu teardown: tiêu đề, thẻ H2, nhãn nút, số từ của 15 trang, thu ngày 2026-12-03 |
 
 Khi cần trích dẫn số liệu cho khách hoặc cho lãnh đạo, lấy từ `research-evidence.md` chứ không lấy từ trí nhớ.

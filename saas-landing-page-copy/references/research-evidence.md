@@ -283,6 +283,6 @@ MECLABS công bố phương pháp và bằng sáng chế, nhưng không công b�
 | [8] | Baymard Institute, Checkout Optimization, 2024 | 11,3 trường form, 17% bỏ vì phức tạp | 2026-12-03, https://baymard.com/research-articles/checkout-flow-average-form-fields |
 | [9] | Wingify, case Yuppiechef, bỏ thanh điều hướng | Chuyển đổi từ 3% lên 6% | 2026-12-03, https://wingify.com/blog/a-b-testing-case-study-navigation-menu/ |
 | [10] | Unbounce, 10 A/B testing examples, case Going | Đổi nhãn nút, lượt dùng thử tăng 104% | 2026-12-03, https://unbounce.com/a-b-testing/examples/ |
-| [11] | Teardown nội bộ 15 trang SaaS, dữ liệu tại `04_SHARED_ASSETS/DATASETS/saas_lp_teardown.json` | Tiêu đề, độ dài, nhãn nút, cấu trúc khối | 2026-12-03 |
+| [11] | Teardown nội bộ 15 trang SaaS, dữ liệu tại `data/saas_lp_teardown.json` | Tiêu đề, độ dài, nhãn nút, cấu trúc khối | 2026-12-03 |
 
 Ghi chú kiểm tra liên kết ngày 2026-12-03. Các nguồn [3], [4], [5], [6], [8], [9] trả về 200 khi kiểm tra tự động. Nguồn [1], [2], [10] và [7] chặn yêu cầu tự động bằng 403; nội dung [1], [2], [10] đã đọc được đầy đủ bằng trình duyệt trong cùng ngày, còn [7] chỉ xác minh được phần tóm tắt trên trang nhà xuất bản.
