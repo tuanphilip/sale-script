@@ -15,6 +15,7 @@
 | [`discovery-question-bank.md`](discovery-question-bank.md) | Ready-to-use discovery questions mapped to PAIN/GAIN/FEAR/LOGIC and 3 value levels |
 | [`talk-tracks.md`](talk-tracks.md) | Email, call, voicemail, and LinkedIn templates using the frameworks |
 | [`stakeholder-map.md`](stakeholder-map.md) | Personal value drivers by role (CTO, CFO, COO, CRO, CIO, Director, Champion) |
+| [`saas-landing-page-copy/`](saas-landing-page-copy/) | Packaged skill: write and score SaaS landing page copy for paid traffic, with an 8-gate scorer and evidence-backed benchmarks |
 | [`sheth-consumption-values.md`](sheth-consumption-values.md) | **B2C**: Sheth–Newman–Gross Theory of Consumption Values — 5 giá trị tiêu dùng, thang đo mẫu, ma trận trọng số theo ngành, cách chạy SEM/khảo sát |
 | [`b2b-vs-b2c.md`](b2b-vs-b2c.md) | So sánh 24 chiều giữa quyết định mua B2B và B2C — buying center vs solo decision, FCB Grid, ánh xạ 3 tầng ↔ 5 giá trị, rủi ro, proof, kênh, objection map, vùng lai |
 
