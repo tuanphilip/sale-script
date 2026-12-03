@@ -17,7 +17,7 @@ Quy trình tạo và soát bản copy trang đích cho phần mềm và SaaS, c�
 
 ## Khi Nào Dùng
 
-Dùng khi viết mới trang đích cho chiến dịch quảng cáo phần mềm, khi soát trang đích đang chạy ads nhưng tỷ lệ chốt thấp, khi tách một trang chủ nhiều nhánh thành nhiều trang đích theo nguồn traffic, hoặc khi viết lại phần mở đầu của trang sản phẩm.
+Dùng khi viết mới trang đích cho chiến dịch quảng cáo phần mềm. Dùng khi soát trang đích đang chạy ads nhưng tỷ lệ chốt thấp. Dùng khi tách một trang chủ nhiều nhánh thành nhiều trang đích theo nguồn traffic, hoặc khi viết lại phần mở đầu của trang sản phẩm.
 
 Không dùng cho thương mại điện tử, bán lẻ, sản phẩm vật lý, đấu thầu phần cứng. Phạm vi của skill này chỉ là phần mềm và SaaS.
 
