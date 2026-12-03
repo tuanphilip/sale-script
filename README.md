@@ -15,6 +15,8 @@
 | [`discovery-question-bank.md`](discovery-question-bank.md) | Ready-to-use discovery questions mapped to PAIN/GAIN/FEAR/LOGIC and 3 value levels |
 | [`talk-tracks.md`](talk-tracks.md) | Email, call, voicemail, and LinkedIn templates using the frameworks |
 | [`stakeholder-map.md`](stakeholder-map.md) | Personal value drivers by role (CTO, CFO, COO, CRO, CIO, Director, Champion) |
+| [`sheth-consumption-values.md`](sheth-consumption-values.md) | **B2C**: Sheth–Newman–Gross Theory of Consumption Values — 5 giá trị tiêu dùng, thang đo mẫu, ma trận trọng số theo ngành, cách chạy SEM/khảo sát |
+| [`b2b-vs-b2c.md`](b2b-vs-b2c.md) | So sánh 24 chiều giữa quyết định mua B2B và B2C — buying center vs solo decision, FCB Grid, ánh xạ 3 tầng ↔ 5 giá trị, rủi ro, proof, kênh, objection map, vùng lai |
 
 ---
 
@@ -34,6 +36,14 @@ Technical Value → Business Value → Personal Value
 | **FEAR** | Proposal/Negotiation | Close — reduce perceived risk |
 | **LOGIC** | Close/Sign-off | Defend — equip champion for internal approval |
 
+### 3. Sheth — 5 Consumption Values (B2C)
+```
+Functional · Social · Emotional · Epistemic · Conditional
+```
+Dùng cho khách hàng cá nhân. Ba mệnh đề: lựa chọn là hàm đa giá trị · trọng số khác nhau theo tình huống · các giá trị độc lập.
+
+> **Chọn khung đúng:** B2B → mô hình 3 tầng. B2C → Sheth 5 giá trị. Xem [`b2b-vs-b2c.md`](b2b-vs-b2c.md) để biết khi nào dùng cái nào.
+
 ---
 
 ## 🚀 Quick Start
@@ -49,6 +59,8 @@ cat value-matrix-detailed.md          # Pick specific KPIs for your buyer
 cat discovery-question-bank.md        # Run effective discovery
 cat talk-tracks.md                    # Copy-paste messaging
 cat stakeholder-map.md                # Multi-thread with personal value
+cat sheth-consumption-values.md       # B2C: 5 consumption values
+cat b2b-vs-b2c.md                     # Chọn đúng khung cho đúng loại khách
 ```
 
 ---
