@@ -156,3 +156,14 @@ Script đo tám cổng: độ dài, độ dài tiêu đề, mật độ con số
 | `data/saas_lp_teardown.json` | Dữ liệu teardown: tiêu đề, thẻ H2, nhãn nút, số từ của 15 trang, thu ngày 2026-12-03 |
 
 Khi cần trích dẫn số liệu cho khách hoặc cho lãnh đạo, lấy từ `research-evidence.md` chứ không lấy từ trí nhớ.
+
+## Nguồn Tham Khảo / Sources
+
+| Mã | Nguồn |
+|----|-------|
+| [1] | Unbounce, Conversion Benchmark Report 2024, chuyên trang SaaS |
+| [2] | MECLABS Institute, Conversion Sequence Heuristic, bằng sáng chế Mỹ 8.155.995 |
+| [3] | Nielsen Norman Group, Scrolling and Attention, 2018 |
+| [4] | Baymard Institute, Checkout Optimization, 2024 |
+
+Danh mục đầy đủ 11 nguồn, ngày truy cập và ghi chú kiểm tra liên kết nằm trong `references/research-evidence.md`.
