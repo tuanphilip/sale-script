@@ -18,6 +18,7 @@
 | [`saas-landing-page-copy/`](saas-landing-page-copy/) | Packaged skill: write and score SaaS landing page copy for paid traffic, with an 8-gate scorer and evidence-backed benchmarks |
 | [`sheth-consumption-values.md`](sheth-consumption-values.md) | **B2C**: Sheth–Newman–Gross Theory of Consumption Values — 5 giá trị tiêu dùng, thang đo mẫu, ma trận trọng số theo ngành, cách chạy SEM/khảo sát |
 | [`b2b-vs-b2c.md`](b2b-vs-b2c.md) | So sánh 24 chiều giữa quyết định mua B2B và B2C — buying center vs solo decision, FCB Grid, ánh xạ 3 tầng ↔ 5 giá trị, rủi ro, proof, kênh, objection map, vùng lai |
+| [`software-value-and-roles.md`](software-value-and-roles.md) | **Chuyên sâu phần mềm/công nghệ**: 7 đặc tính kinh tế, 12 nhóm giá trị, bản đồ theo loại phần mềm, 14 vai trò B2B, 10 chân dung B2C, so sánh hành vi mua & sử dụng, mô hình giá, 12 dạng thất bại giá trị, phương trình giá trị |
 
 ---
 
